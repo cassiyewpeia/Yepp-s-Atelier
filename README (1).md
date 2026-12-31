@@ -30,14 +30,6 @@ A Notion-style productivity hub and aesthetic digital journal that runs entirely
 - Press **Enter** for a new block, and **Backspace** on an empty block to remove it.
 - Select a scrapbook item to show its resize, rotate, edit and delete buttons.
 
-## Publish with GitHub Pages
-
-1. Create a repository named `yepps-atelier`.
-2. Upload `index.html` and `README.md` to the top level of the repository.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`.
-5. Save, wait a few minutes, then open your live site.
-
 ## Your data and privacy
 
 - Each person creates a name and password. Their data is encrypted (AES-GCM) and saved only in their own browser.
